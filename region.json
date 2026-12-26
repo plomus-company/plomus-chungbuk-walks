@@ -1,0 +1,49 @@
+{
+  "slug": "chungbuk",
+  "name": "충북",
+  "en": "CHUNGBUK",
+  "tag": "세 봉우리에서 호숫가 별장까지",
+  "places": [
+    {
+      "name": "도담삼봉",
+      "en": "Dodamsambong Peaks",
+      "theme": "river",
+      "model": "rock",
+      "time": "morning",
+      "item": "삼봉 엽서",
+      "fact": "단양을 휘도는 남한강 한가운데 바위 봉우리 셋이 섬처럼 솟아 있어요.",
+      "question": "도담삼봉을 품고 흐르는 강은 어디일까요?",
+      "answers": ["금강", "남한강", "낙동강"],
+      "correct": 1
+    },
+    {
+      "name": "법주사",
+      "en": "Beopjusa Temple",
+      "theme": "mountain",
+      "model": "temple",
+      "time": "dusk",
+      "item": "풍경 장식",
+      "fact": "보은 법주사의 팔작지붕 너머로 속리산 능선이 이어져요.",
+      "question": "법주사가 자리한 산은 어디일까요?",
+      "answers": ["속리산", "월악산", "소백산"],
+      "correct": 0
+    },
+    {
+      "name": "청남대",
+      "en": "Cheongnamdae",
+      "theme": "garden",
+      "model": "lake",
+      "time": "night",
+      "item": "물결 책갈피",
+      "fact": "대청호 물가에 정원을 품은 청남대는 한때 대통령의 별장이었어요.",
+      "question": "청남대 정원에서 바라보는 호수는 어디일까요?",
+      "answers": ["충주호", "괴산호", "대청호"],
+      "correct": 2
+    }
+  ],
+  "sources": [
+    "https://www.danyang.go.kr/geopark/1759",
+    "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=56&pageIndex=114&pageUnit=12&searchCnd=all&searchMainSe=ATTR&tourNo=324",
+    "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=60&searchMainSe=ATTR&tourNo=1069"
+  ]
+}
